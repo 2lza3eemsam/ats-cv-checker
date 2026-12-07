@@ -1,0 +1,26 @@
+Jane Doe
+Backend Developer
+jane.doe@example.com | +36 30 123 4567 | linkedin.com/in/janedoe | github.com/janedoe
+
+Summary
+Backend developer with 7 years building Python APIs and payments platform services on AWS.
+
+Experience
+Backend Engineer, PayFast Ltd, Jan 2020 - Present
+- Built REST APIs in Python with FastAPI and Django serving 2M requests per day
+- Designed microservices for the payments platform, cutting checkout latency by 35%
+- Migrated 12 services to Docker on AWS, saving $40k per year
+- Helped with the deployment pipeline
+- Responsible for data pipelines feeding PostgreSQL
+- Introduced Kafka event streaming for fintech reconciliation jobs
+
+Software Engineer, DataCo, Jun 2016 - Dec 2019
+- Developed SQL reporting on PostgreSQL used by 300 analysts
+- Worked on infrastructure scripts
+- Improved observability with Prometheus and Grafana dashboards
+
+Education
+BSc Computer Science, Budapest University of Technology, 2012 - 2016
+
+Skills
+Python, Django, FastAPI, SQL, PostgreSQL, Docker, AWS, Kafka, CI/CD, Git, communication

@@ -1,0 +1,22 @@
+Senior Backend Engineer
+
+We are looking for a Senior Backend Engineer to build and scale the APIs behind our payments platform.
+
+Responsibilities
+- Design and build REST APIs and microservices in Python
+- Own data pipelines and keep our PostgreSQL databases fast and reliable
+- Deploy services with Docker and Kubernetes on AWS
+- Improve CI/CD and observability for the payments platform
+- Collaborate with product and mentor junior engineers
+
+Requirements
+- 5+ years of backend experience with Python (Django or FastAPI)
+- Strong SQL and PostgreSQL skills
+- Experience with Docker, Kubernetes and AWS
+- Experience building payments or fintech systems
+- Good communication skills
+
+Nice to have
+- Kafka or RabbitMQ
+- Terraform
+- Go
